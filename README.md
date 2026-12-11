@@ -5,7 +5,7 @@ IdentiChain is a self-sovereign digital identity platform designed for people di
 
 IdentiChain solves this with an individual-owned, cryptographically verified SHA-256 document vault, AI symptom triage, emergency micro-aid wallet, and a verifier QR scanning portal that works across partner clinics, banks, and NGOs in any country.
 
----
+
 
 ## 📐 System Architecture Diagram
 
