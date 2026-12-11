@@ -40,7 +40,7 @@ flowchart TD
     Server --> MongoDB
 ```
 
----
+
 
 ## ✨ Core Features
 
@@ -70,7 +70,7 @@ flowchart TD
 6. **Cross-Border Partner Network Simulation**:
    - Corridor map & status grid demonstrating cross-border interoperability across Poland, Germany, Romania, Czechia, and Moldova.
 
----
+
 
 ## 🚀 Quick Start & Installation
 
